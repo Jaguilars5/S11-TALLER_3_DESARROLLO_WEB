@@ -1,0 +1,7 @@
+[submodule "back"]
+    path = back
+    url = https://github.com/Jaguilars5/S11-TALLER_3_DESARROLLO_WEB_BACK.git
+
+[submodule "front"]
+    path = front
+    url = https://github.com/Jaguilars5/S11-TALLER_3_DESARROLLO_WEB_FRONT.git
